@@ -61,7 +61,20 @@
 
 <body>
 
-<button id="theme-toggle">🌙</button>
+<div class="top-controls">
+    <div class="search-container">
+        <input
+            type="search"
+            id="site-search"
+            placeholder="Search the wiki..."
+            autocomplete="off"
+            aria-label="Search the wiki"
+        >
+        <div id="search-results"></div>
+    </div>
+
+    <button id="theme-toggle">🌙</button>
+</div>
 
 <main>
 
@@ -157,6 +170,6 @@
 </main>
 
 <script src="js/theme.js"></script>
-
+<script src="js/search.js"></script>
 </body>
 </html>
