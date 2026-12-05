@@ -3127,3 +3127,120 @@ body.dark #search-results p {
 body.dark #search-results a:hover {
     background: #3a3a3a;
 }
+/* ============================= */
+/* FEATURED UPDATE 2            */
+/* ============================= */
+
+.featured-update {
+    width: 100%;
+    margin: 25px auto 35px;
+}
+
+.featured-update-card {
+    position: relative !important;
+
+    width: 100%;
+    max-width: none;
+    min-height: 240px;
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 15px;
+    padding: 25px;
+
+    border: none !important;
+    box-shadow: none !important;
+    overflow: visible !important;
+}
+
+/* Imagem */
+.featured-update-card img {
+    width: 260px;
+    height: 180px;
+
+    object-fit: cover;
+    display: block;
+
+    border-radius: 15px;
+}
+
+/* Título */
+.featured-update-card h3 {
+    margin: 0;
+    padding: 0;
+
+    text-align: center;
+    font-size: 1.3rem;
+}
+
+/* Badge NEW */
+.featured-update-card .new-badge {
+    position: absolute !important;
+
+    top: -12px;
+    right: -12px;
+
+    z-index: 10;
+
+    background: #ffffff;
+    color: #ff8c00;
+
+    border: 2px solid #ff8c00;
+    border-radius: 20px;
+
+    padding: 6px 12px;
+
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1px;
+
+    white-space: nowrap;
+    margin: 0;
+}
+
+/* Dark mode */
+body.dark .featured-update-card .new-badge {
+    background: #333;
+    color: #ff8c00;
+}
+
+/* Hover */
+.featured-update-card:hover {
+    transform: translateY(-3px);
+    box-shadow: none !important;
+    transition: 0.2s ease;
+}
+
+/* ============================= */
+/* MOBILE                       */
+/* ============================= */
+
+@media (max-width: 600px) {
+
+    .featured-update-card {
+        min-height: 190px;
+        padding: 15px;
+    }
+
+    .featured-update-card img {
+        width: 200px;
+        height: 140px;
+        border-radius: 12px;
+    }
+
+    .featured-update-card h3 {
+        font-size: 1.1rem;
+    }
+
+    .featured-update-card .new-badge {
+        top: -9px;
+        right: -7px;
+
+        font-size: 12px;
+        padding: 4px 9px;
+    }
+}

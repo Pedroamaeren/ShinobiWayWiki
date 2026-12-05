@@ -1,0 +1,292 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-8R4BJLLWHL"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-8R4BJLLWHL');
+    gtag('config', 'G-3QKWFMVK24');
+</script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Flame Kage Outfit - ShinobiWay Wiki</title>
+
+    <link rel="canonical" href="https://shinobiwaywiki.wiki/flamekageoutfit.html">
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Google AdSense -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8583532510464072"
+        crossorigin="anonymous"></script>
+
+</head>
+
+<body>
+
+<main>
+
+    <img src="assets/categories/flamekageoutfit.jpg"
+         alt="Flame Kage Outfit"
+         class="intro-image">
+
+
+    <div class="fire-header">
+        <h1 class="fire-title">FLAME KAGE OUTFIT</h1>
+    </div>
+
+
+    <div class="fire-box">
+
+        <div class="boss-content">
+
+            <div class="boss-left">
+
+                <h2>Description</h2>
+
+                <p class="material-text">
+                    The robes of the village leader, passed on to whoever carries the Will of Fire.
+                </p>
+
+
+                <h2>Drops From</h2>
+
+                <p class="material-text">
+                    Flame Kage - 1%
+                </p>
+
+
+                <h2>Buffs</h2>
+
+                <div class="buff-box">
+
+                    <h3>Base</h3>
+
+                    <ul class="material-list">
+                        <li>+75 Max Health</li>
+                        <li>+30 Max Chakra</li>
+                    </ul>
+
+
+                    <h3 class="ss-rank">S</h3>
+
+                    <ul class="material-list">
+                        <li>+120 Max Health</li>
+                        <li>+70 Max Chakra</li>
+                        <li>+5% Yellow Flash damage</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <div class="boss-right">
+
+                <img src="assets/categories/flamekageoutfit.jpg"
+                     alt="Flame Kage Outfit"
+                     class="boss-image">
+
+
+                <div class="lock-section">
+
+                    <img id="lockIcon1"
+                         src="assets/categories/lockopen.png"
+                         class="lock-icon"
+                         alt="First Lock">
+
+                    <img id="lockIcon2"
+                         src="assets/categories/lockopen.png"
+                         class="lock-icon"
+                         alt="Second Lock">
+
+                </div>
+
+
+                <div class="materials-box">
+
+                    <h2>Materials Required in Blacksmith</h2>
+
+
+                    <div class="material-item">
+
+                        <a href="leather.html">
+                            <img src="assets/categories/materialal.png"
+                                 alt="Leather">
+                        </a>
+
+                        <span>
+                            <a href="leather.html" class="wiki-link">
+                                Leather
+                            </a>
+                        </span>
+
+                        <strong id="leatherAmount">×20</strong>
+
+                    </div>
+
+
+                    <div class="material-item">
+
+                        <a href="kagechakrafragment.html">
+                            <img src="assets/categories/kagecf.jpg"
+                                 alt="Kage's Chakra Fragment">
+                        </a>
+
+                        <span>
+                            <a href="kagechakrafragment.html" class="wiki-link">
+                                Kage's Chakra Fragment
+                            </a>
+                        </span>
+
+                        <strong id="kageAmount">×2</strong>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="page-navigation">
+
+        <div class="nav-side">
+            <a href="shadowleaf.html" class="arrow">&larr;</a>
+            <span>Shadow Leaf</span>
+        </div>
+
+        <div class="nav-side">
+            <span>Crow Mask</span>
+            <a href="crowmask.html" class="arrow">&rarr;</a>
+        </div>
+
+    </div>
+
+</main>
+
+
+<div class="navigation-buttons">
+
+    <button id="home-button" type="button">
+        <img src="assets/home.png" alt="Home">
+    </button>
+
+    <button id="back-button" type="button">
+        <img src="assets/back.png" alt="Back">
+    </button>
+
+</div>
+
+
+<div class="search-container">
+
+    <input type="search"
+           id="site-search"
+           placeholder="Search the wiki..."
+           autocomplete="off">
+
+    <div id="search-results"></div>
+
+</div>
+
+
+<button id="theme-toggle">🌙</button>
+
+
+<script src="js/theme.js"></script>
+<script src="js/search.js"></script>
+<script src="js/navigation.js"></script>
+<script src="js/back.js"></script>
+
+
+<script>
+
+let lock1Closed = false;
+let lock2Closed = false;
+
+const lock1 = document.getElementById("lockIcon1");
+const lock2 = document.getElementById("lockIcon2");
+
+const leather = document.getElementById("leatherAmount");
+const kage = document.getElementById("kageAmount");
+
+
+lock1.addEventListener("click", () => {
+
+    lock1Closed = !lock1Closed;
+
+    updateLocks();
+
+});
+
+
+lock2.addEventListener("click", () => {
+
+    lock2Closed = !lock2Closed;
+
+    updateLocks();
+
+});
+
+
+function updateLocks() {
+
+    lock1.src = lock1Closed
+        ? "assets/categories/lockclosed.png"
+        : "assets/categories/lockopen.png";
+
+    lock2.src = lock2Closed
+        ? "assets/categories/lockclosed.png"
+        : "assets/categories/lockopen.png";
+
+
+    const closedLocks =
+        Number(lock1Closed) + Number(lock2Closed);
+
+
+    if (closedLocks === 0) {
+
+        updateMaterial(leather, "×20");
+        updateMaterial(kage, "×2");
+
+    } else if (closedLocks === 1) {
+
+        updateMaterial(leather, "×22");
+        updateMaterial(kage, "×3");
+
+    } else {
+
+        updateMaterial(leather, "×24");
+        updateMaterial(kage, "×3");
+
+    }
+
+}
+
+
+function updateMaterial(element, newValue) {
+
+    element.classList.remove("flash");
+
+    void element.offsetWidth;
+
+    element.textContent = newValue;
+
+    element.classList.add("flash");
+
+}
+
+</script>
+
+</body>
+</html>
